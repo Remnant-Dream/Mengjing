@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "release": "v0.1.0-preview.1",
+  "desktop": {
+    "platform": "windows-x64",
+    "archive": {
+      "file": "Mengjing-0.1.0-preview.1-windows-x64.zip",
+      "url": "https://github.com/Remnant-Dream/Mengjing/releases/download/v0.1.0-preview.1/Mengjing-0.1.0-preview.1-windows-x64.zip",
+      "bytes": 27594623,
+      "sha256": "fc21ad8c95bf3147b1f7df01f302f3a47d1aa2b68123dacac814411a968fe7de"
+    },
+    "directory": "Mengjing",
+    "launcher": "梦景.exe",
+    "python": "runtime/python.exe",
+    "compiler": "compiler/make.py",
+    "sample": "compiler/examples/Traveler.json",
+    "sampleExpected": {
+      "ticks": 80,
+      "shots": 1,
+      "film": "BBS/films/traveler.dat"
+    },
+    "requiresMinecraft": false,
+    "requiresExternalPython": false
+  },
+  "game": {
+    "purpose": "in_game_playback_only",
+    "edition": "java",
+    "minecraft": "1.20.1",
+    "java": {
+      "minimumMajor": 17,
+      "recommendedMajor": 17
+    },
+    "loader": {
+      "id": "fabric",
+      "minimum": "0.16.10",
+      "referenceVersion": "0.19.5",
+      "installer": "https://fabricmc.net/use/installer/",
+      "metadata": "https://meta.fabricmc.net/v2/versions/loader/1.20.1/0.19.5"
+    },
+    "directory": "mods",
+    "requiredMods": [
+      {
+        "id": "fabric-api",
+        "name": "Fabric API",
+        "version": "0.92.9+1.20.1",
+        "modrinthProject": "P7dR8mSH",
+        "modrinthVersion": "hu6gukgT",
+        "metadata": "https://api.modrinth.com/v2/version/hu6gukgT",
+        "file": "fabric-api-0.92.9+1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/hu6gukgT/fabric-api-0.92.9%2B1.20.1.jar",
+        "bytes": 2111565,
+        "sha512": "9437e8561c0ce83031607f3015a4d487553c4cdd22ec91e2c874976139d1dcfd3ef909f78b89e8c3a6c35fdab6d79b34ed9624c3462ed2dfbaa85188b7249c02",
+        "requires": []
+      },
+      {
+        "id": "bbs",
+        "name": "BBS FS",
+        "version": "2.7-1.20.1",
+        "modrinthProject": "ZeRO0IDA",
+        "modrinthVersion": "tD7xHigj",
+        "metadata": "https://api.modrinth.com/v2/version/tD7xHigj",
+        "file": "bbs-2.7-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/ZeRO0IDA/versions/tD7xHigj/bbs-2.7-1.20.1.jar",
+        "bytes": 9218444,
+        "sha512": "2d57180e2a7ba87dc5eda62a3a992ba9ef4957e39a44dcd3ee206adb7287def597a456cb61d0728ac37e05e84345db30c0ee9783ba1e9ac50385eb766251290b",
+        "requires": [
+          "fabric-api"
+        ]
+      }
+    ]
+  }
+}

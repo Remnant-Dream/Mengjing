@@ -4,6 +4,16 @@
 
 [查看 Windows 试用版、对应源码和无声演示](https://github.com/Remnant-Dream/Mengjing/releases)　·　[跟着教程试拍四秒](QUICKSTART.md)　·　[反馈问题](https://github.com/Remnant-Dream/Mengjing/issues)
 
+## 让自己的 Agent 帮你试拍
+
+把下面这句话发给能下载文件、在本机执行命令的 Agent。只想离线试拍，删掉最后一句即可。
+
+> 请按 https://github.com/Remnant-Dream/Mengjing 的 Agent 指南安装梦景。优先用我发的 Windows ZIP，没有就下载。跑通四秒试拍，导出并重新导入。再给独立的 Fabric 1.20.1 测试实例补齐必需模组，保留我原来的整合包和存档。
+
+**[Agent 从这里开始](AGENT_QUICKSTART.md)**　·　[版本与依赖清单](dependencies.json)　·　[手动操作教程](QUICKSTART.md)
+
+网络慢时，朋友可以把同一份 [Windows ZIP](https://github.com/Remnant-Dream/Mengjing/releases/download/v0.1.0-preview.1/Mengjing-0.1.0-preview.1-windows-x64.zip) 直接发给你。桌面试拍不需要装游戏。游戏内播放另需 Java 17、Minecraft Java 1.20.1、Fabric Loader、Fabric API 和 BBS FS。Agent 能执行到哪一步取决于本机工具、启动器和授权。
+
 [![梦景无声介绍片封面。旅人在路灯下抬头，一架纸飞机划过夜空。](images/cover.jpg)](https://github.com/Remnant-Dream/Mengjing/releases)
 
 ## 不接 AI，先拍一次

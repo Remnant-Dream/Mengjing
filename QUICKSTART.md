@@ -2,6 +2,8 @@
 
 [返回项目首页](README.md)　·　[查看发布页](https://github.com/Remnant-Dream/Mengjing/releases)
 
+想让 Agent 代办，直接用 [Agent 安装与试拍指南](AGENT_QUICKSTART.md)。下面是手动操作步骤。
+
 这里用同一个镜头试两次。第一次直接在本机播放样例，第二次自己写要求，交给 AI 制作。
 
 ## 1　先花一分钟试拍
@@ -47,6 +49,8 @@
 此版本只导入说明，压缩包中的脚本和外部依赖不会自动安装。不要把隐私、密钥或未经同意的素材放进说明。原有桌面版使用者可以先备份原库，再手动导入个人说明 JSON。
 
 ## 5　在 BBS 里看第一遍
+
+本版按 Minecraft Java 1.20.1 和 Java 17 准备。Fabric Loader 参考版本为 0.19.5。这组文件要求 Loader 至少为 0.16.10。只需安装 [Fabric API 0.92.9+1.20.1](https://modrinth.com/mod/fabric-api/version/hu6gukgT) 和 [BBS FS 2.7-1.20.1](https://modrinth.com/mod/bbs-fs/version/tD7xHigj) 两个模组。[固定版本与文件校验值](dependencies.json) 可供 Agent 核对。已有同名或不同构建时先确认，不要重复安装。
 
 使用备份过的独立测试世界。先退出影片编辑页，避免自动保存覆盖文件。检查同名文件，照着工程包里的「先读我.md」和「布景.md」操作。
 
