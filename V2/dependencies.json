@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "repository": "Remnant-Dream/Mengjing",
+  "tag": "v2.0.0-beta.1",
+  "channel": "beta",
+  "release": "https://github.com/Remnant-Dream/Mengjing/releases/tag/v2.0.0-beta.1",
+  "platform": "windows-x64",
+  "installer": {
+    "file": "Mengjing-2.0.0-beta.1-win-x64.exe",
+    "bytes": 1048576,
+    "sha256": "0c9fe47846debcd74ae6ae71bef8812f01d4bb4eb064e915ac9e3ae3c094e482",
+    "url": "https://github.com/Remnant-Dream/Mengjing/releases/download/v2.0.0-beta.1/Mengjing-2.0.0-beta.1-win-x64.exe"
+  },
+  "optionalPack": {
+    "file": "Mengjing-BlockActors-1.0.0.mjpack.zip",
+    "id": "mengjing.basic.actors",
+    "version": "1.0.0",
+    "bytes": 337903,
+    "sha256": "503f16aae70842d38575190763b6ebcf77381fc6aeb4599de201ea73d736a045",
+    "url": "https://github.com/Remnant-Dream/Mengjing/releases/download/v2.0.0-beta.1/Mengjing-BlockActors-1.0.0.mjpack.zip"
+  },
+  "runtime": {
+    "bundled": false,
+    "bytes": 41899822,
+    "hosts": [
+      "www.python.org",
+      "files.pythonhosted.org"
+    ],
+    "requiresInteractiveConsent": true,
+    "files": [
+      {
+        "name": "python-3.12.10-embed-amd64.zip",
+        "bytes": 11133606,
+        "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+        "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip"
+      },
+      {
+        "name": "lib.msi",
+        "bytes": 7458816,
+        "sha256": "699b862a3a0330114f8ddae9b92e394b4ee93341ba90e19710982cae62cd4079",
+        "url": "https://www.python.org/ftp/python/3.12.10/amd64/lib.msi"
+      },
+      {
+        "name": "tcltk.msi",
+        "bytes": 3584000,
+        "sha256": "55c96ffad69b1c834aa52e11b9ce41637a178ba6ad6607e83956044834276e2a",
+        "url": "https://www.python.org/ftp/python/3.12.10/amd64/tcltk.msi"
+      },
+      {
+        "name": "numpy-2.2.6-cp312-cp312-win_amd64.whl",
+        "bytes": 12614190,
+        "sha256": "c1f9540be57940698ed329904db803cf7a402f3fc200bfe599334c9bd84a40b2",
+        "url": "https://files.pythonhosted.org/packages/36/fa/8c9210162ca1b88529ab76b41ba02d433fd54fecaf6feb70ef9f124683f1/numpy-2.2.6-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "pillow-11.3.0-cp312-cp312-win_amd64.whl",
+        "bytes": 6986324,
+        "sha256": "a6444696fce635783440b7f7a9fc24b3ad10a9ea3f0ab66c5905be1c19ccf17d",
+        "url": "https://files.pythonhosted.org/packages/8c/ce/e7dfc873bdd9828f3b6e5c2bbb74e47a98ec23cc5c74fc4e54462f0d9204/pillow-11.3.0-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "moderngl-5.13.0-cp312-cp312-win_amd64.whl",
+        "bytes": 110202,
+        "sha256": "9fa18165d2e1d4c2e7587540fb7938b45f576c66cf14dc2ca672dc63dd124d64",
+        "url": "https://files.pythonhosted.org/packages/50/c2/36775568c48af98997d8abfdcc3ea0af254af1ef2d1128b152f948207ea6/moderngl-5.13.0-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "glcontext-3.3.0-cp312-cp312-win_amd64.whl",
+        "bytes": 12684,
+        "sha256": "a8fe8b995e2128257d4c8e0898b2828b343fe6858fcd8b1c69e746e5d84690d9",
+        "url": "https://files.pythonhosted.org/packages/63/61/fc16aff9d8ecb8c2a8a4b9bedeecd2bba9b56f68c3eae3541cf1ec09f08a/glcontext-3.3.0-cp312-cp312-win_amd64.whl"
+      }
+    ]
+  },
+  "guide": "https://github.com/Remnant-Dream/Mengjing/blob/v2.0.0-beta.1/V2/README.md",
+  "agent": "https://github.com/Remnant-Dream/Mengjing/blob/v2.0.0-beta.1/V2/AGENT.md",
+  "gameRequired": false,
+  "signed": false
+}

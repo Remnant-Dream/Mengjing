@@ -1,4 +1,6 @@
-# 梦景入门 · 拍一次抬头
+# 梦景 V1 入门 · 拍一次抬头
+
+> 正在使用空白工作台或方块人基础包？请看 [V2 教程](V2/README.md)。
 
 [返回项目首页](README.md)　·　[查看发布页](https://github.com/Remnant-Dream/Mengjing/releases)
 
